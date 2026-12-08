@@ -4,16 +4,15 @@
     "allowJs": true,
     "esModuleInterop": true,
     "lib": ["DOM", "ESNext"],
-    "moduleResolution": "node",
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "noEmit": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "target": "ESNext",
     "strict": true,
-    "allowSyntheticDefaultImports": true,
     "experimentalDecorators": true,
-    "noImplicitAny": true,
     "strictPropertyInitialization": false,
-    "strictNullChecks": true
+    "types": ["node"]
   }
 }
